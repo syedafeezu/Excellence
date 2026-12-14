@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run C++",
+      "type": "shell",
+      "command": "g++ -std=c++20 -O2 -Wall -Wextra \"${file}\" -o \"%TEMP%\\${fileBasenameNoExtension}.exe\" && \"%TEMP%\\${fileBasenameNoExtension}.exe\" < \"${fileDirname}\\0_INPUT.txt\" > \"${fileDirname}\\0_OUTPUT.txt\"",
+      "options": { "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] } },
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
